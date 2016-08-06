@@ -5,9 +5,9 @@
 | ✔ | GET    | `/users/{id}/tracks`            | list of tracks of the user |
 | ✔ | GET    | `/users/{id}/playlists`         | list of playlists (sets) of the user |
 | ✔ | GET    | `/users/{id}/followings`        | list of users who are followed by the user |
-|  | GET    | `/users/{id}/followings/{id}`   | a user who is followed by the user |
-|  | PUT    | `/users/{id}/followings/{id}`   | a user who is followed by the user |
-|  | DELETE | `/users/{id}/followings/{id}`   | a user who is followed by the user |
+| ✔ | GET    | `/users/{id}/followings/{id}`   | a user who is followed by the user |
+| ✔ | PUT    | `/users/{id}/followings/{id}`   | a user who is followed by the user |
+| ✔ | DELETE | `/users/{id}/followings/{id}`   | a user who is followed by the user |
 | ✔ | GET    | `/users/{id}/followers`         | list of users who are following the user |
 |  | GET    | `/users/{id}/followers/{id}`    | user who is following the user |
 |  | GET    | `/users/{id}/comments`          | list of comments from this user |
